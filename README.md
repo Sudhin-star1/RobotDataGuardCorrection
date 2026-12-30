@@ -108,7 +108,3 @@ Dataset: [LeRobot SO-101 pick-and-place](https://huggingface.co/datasets/lerobot
 - [Quality over Quantity: Demonstration Curation via Influence Functions for Data-Centric Robot Learning](https://arxiv.org/abs/2603.09056) (2026).
 - [Consistency Matters: Defining Demonstration Data Quality Metrics in Robot Learning from Demonstration](https://arxiv.org/abs/2412.14309) (2024 preprint).
 - [LeRobotDataset v3.0 documentation](https://huggingface.co/docs/lerobot/lerobot-dataset-v3).
-
-### Attribution
-
-Experiments were executed by Sudhin (GitHub: [Sudhin-star1](https://github.com/Sudhin-star1)) on a local Ubuntu laptop. ChatGPT assisted with implementation, protocol design, analysis of the reported outputs and document drafting. The correction pilot and final experiments were not executed by the assistant.
