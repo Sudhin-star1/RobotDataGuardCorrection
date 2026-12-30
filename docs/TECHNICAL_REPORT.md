@@ -2,7 +2,7 @@
 
 **A controlled offline imitation-learning study**
 
-Sudhin · Independent research · December 2026  
+Sudhin Karki · Independent research · December 2026  
 GitHub: [Sudhin-star1](https://github.com/Sudhin-star1)  
 Independent technical report; not peer reviewed.
 
@@ -179,7 +179,3 @@ Blind temporal repair improved offline action regression compared with both disc
 2. [Quality over Quantity: Demonstration Curation via Influence Functions for Data-Centric Robot Learning](https://arxiv.org/abs/2603.09056), 2026.
 3. [Consistency Matters: Defining Demonstration Data Quality Metrics in Robot Learning from Demonstration](https://arxiv.org/abs/2412.14309), 2024 preprint.
 4. Hugging Face. [LeRobotDataset v3.0 documentation](https://huggingface.co/docs/lerobot/lerobot-dataset-v3).
-
-## Contribution and AI assistance
-
-Sudhin formulated the research questions with guidance, recorded a pre-run hypothesis, verified and executed the pilot and final correction protocols on his laptop, and obtained the reported evidence. ChatGPT assisted with protocol design, implementation and drafting, and summarized the user-provided outputs; it did not run the correction pilot or final experiment. This technical report should be reviewed by the author before publication.
